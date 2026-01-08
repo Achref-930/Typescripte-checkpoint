@@ -42,7 +42,9 @@ This project demonstrates TypeScript interface implementation and class structur
 - Car class implementation adhering to the Vehicle interface
 - Type-safe property initialization
 - Method implementation with specific behavior
-- Multiple vehicle instance examples
+- **13+ diverse vehicle examples** (sports cars, EVs, SUVs, vintage cars, etc.)
+- **Array iteration with forEach method** for batch operations
+- Demonstrates real-world collection management
 
 ## 🛠️ Built With
 
@@ -115,6 +117,39 @@ Details: 2024 Porsche 911
 
 Car engine started
 Details: 2023 Tesla Model S
+
+Car engine started
+Details: 2022 Ford Explorer
+
+Car engine started
+Details: 2021 Honda Civic
+
+Car engine started
+Details: 2024 BMW 7 Series
+
+Car engine started
+Details: 2020 Toyota Prius
+
+Car engine started
+Details: 1957 Chevrolet Bel Air
+
+Car engine started
+Details: 2023 Mazda MX-5 Miata
+
+Car engine started
+Details: 2022 Jeep Wrangler
+
+Car engine started
+Details: 2021 Chrysler Pacifica
+
+Car engine started
+Details: 2024 Audi R8
+
+Car engine started
+Details: 2023 Subaru Outback
+
+Car engine started
+Details: 2022 Hyundai Sonata
 ```
 
 ## 📚 API Reference
@@ -178,6 +213,64 @@ myCar.start();
 // Output:
 // Car engine started
 // Details: 2023 Toyota Camry
+```
+
+### Working with Arrays
+
+The project demonstrates efficient collection management using TypeScript arrays.
+
+#### Creating Multiple Instances
+
+```typescript
+// Create individual car instances
+const sportsCar = new Car("Porsche", "911", 2024);
+const electricCar = new Car("Tesla", "Model S", 2023);
+const suvCar = new Car("Ford", "Explorer", 2022);
+// ... and more
+```
+
+#### Storing in an Array
+
+```typescript
+// Organize all cars in an array
+const allCars = [
+    sportsCar, electricCar, suvCar, compactCar, luxuryCar,
+    hybridCar, vintageCar, convertibleCar, offroadCar,
+    minivanCar, coupeCar, wagonCar, sedanCar
+];
+```
+
+#### Iterating with forEach
+
+```typescript
+// Start all cars using forEach method
+allCars.forEach(car => {
+    car.start();
+    console.log();  // Add blank line for readability
+});
+```
+
+**Benefits of this approach:**
+- ✅ Clean, maintainable code
+- ✅ Easy to add/remove vehicles
+- ✅ Scalable for large collections
+- ✅ Demonstrates array methods and iteration
+- ✅ Type-safe operations with TypeScript
+
+#### Advanced Array Operations
+
+```typescript
+// Filter cars by year
+const modernCars = allCars.filter(car => car.year >= 2023);
+
+// Find a specific car
+const tesla = allCars.find(car => car.make === "Tesla");
+
+// Count total vehicles
+console.log(`Total vehicles: ${allCars.length}`);
+
+// Map to get all makes
+const makes = allCars.map(car => car.make);
 ```
 
 ## 🧪 Testing
@@ -246,6 +339,39 @@ Details: 2024 Porsche 911
 
 Car engine started
 Details: 2023 Tesla Model S
+
+Car engine started
+Details: 2022 Ford Explorer
+
+Car engine started
+Details: 2021 Honda Civic
+
+Car engine started
+Details: 2024 BMW 7 Series
+
+Car engine started
+Details: 2020 Toyota Prius
+
+Car engine started
+Details: 1957 Chevrolet Bel Air
+
+Car engine started
+Details: 2023 Mazda MX-5 Miata
+
+Car engine started
+Details: 2022 Jeep Wrangler
+
+Car engine started
+Details: 2021 Chrysler Pacifica
+
+Car engine started
+Details: 2024 Audi R8
+
+Car engine started
+Details: 2023 Subaru Outback
+
+Car engine started
+Details: 2022 Hyundai Sonata
 ```
 
 ## 💡 Concepts Demonstrated
@@ -267,13 +393,30 @@ Details: 2023 Tesla Model S
 - Maintains type checking during development
 - Generates clean, runnable JavaScript
 
+### 5. Array Management
+- Creating and initializing arrays with objects
+- Using `forEach()` method for iteration
+- Type-safe array operations
+
+### 6. Arrow Functions
+- Modern JavaScript syntax for callbacks
+- Concise function expressions
+- Used in array methods like `forEach()`
+
+### 7. Collection Processing
+- Managing multiple instances efficiently
+- Batch operations on objects
+- Real-world data structure patterns
+
 ## 🗺️ Roadmap
 
 ### Current Version (v1.0.0)
 - ✅ Basic Vehicle interface
 - ✅ Car class implementation
 - ✅ TypeScript compilation setup
-- ✅ Multiple instance examples
+- ✅ 13+ diverse vehicle instances
+- ✅ Array-based collection management
+- ✅ forEach iteration pattern
 
 ### Planned Features
 
