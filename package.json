@@ -1,0 +1,22 @@
+{
+  "name": "typescript-checkpoint",
+  "version": "1.0.0",
+  "description": "TypeScript fundamentals checkpoint demonstrating interface implementation and class structure",
+  "main": "dist/vehicle.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/vehicle.js",
+    "dev": "tsc && node dist/vehicle.js"
+  },
+  "keywords": [
+    "typescript",
+    "interface",
+    "class",
+    "oop"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
